@@ -65,7 +65,7 @@ footer{text-align:center;color:var(--muted);padding:25px}
   <main>
     <section id="s1" class="active-section">
       <div class="card">
-        <span class="tag">INVESTIGATION 01 • THE PROBLEM</span>
+        <span class="tag">CASE FILE 01 • COUNTRY, CULTURE & DEVELOPMENT</span>
         <h2>Welcome, Stage 2 Legal Students.</h2>
         <p>Welcome to your <strong>When Rights Collide Final Assessment Task</strong>. Over the next four weeks, you will investigate Indigenous rights, examine how Australian law protects these rights, explore real-world situations where rights and competing interests collide, and use your research and evidence to develop your own informed legal judgment.</p>
 
@@ -85,47 +85,26 @@ footer{text-align:center;color:var(--muted);padding:25px}
           <p><strong>Both sides have legitimate interests. The question is how the law should respond when those interests collide.</strong></p>
         </div>
 
-        <h3>🧠 Stage 1 — What do you think?</h3>
-        <div class="question">
-          <strong>Which statement best represents your initial position?</strong>
-          <label class="option"><input type="radio" name="initial" value="rights"> Indigenous rights should take priority when they conflict with development.</label>
-          <label class="option"><input type="radio" name="initial" value="balance"> The law should seek a fair balance between Indigenous rights and competing interests.</label>
-          <label class="option"><input type="radio" name="initial" value="development"> Development interests should sometimes take priority.</label>
-          <label class="option"><input type="radio" name="initial" value="unsure"> I'm not sure yet.</label>
-          <label><strong>Explain your thinking in 50–75 words.</strong></label>
-          <textarea id="initialReason" placeholder="There is no right or wrong answer yet. Explain what you currently think and why."></textarea>
-        </div>
+        <h3>🧠 Your Investigation 1 Response</h3>
+        <p>Complete the three questions below. Your response is collected through your school's Microsoft Forms system, so your teacher can see your name and submission.</p>
 
-        <h3>🎯 Stage 2 — What would you need to know?</h3>
-        <p>Before making a final legal judgment, identify the questions you would need answered.</p>
-        <div class="grid">
-          <div class="tile">
-            <h3>📜 The law</h3>
-            <p>What laws and legal principles protect Indigenous rights?</p>
-          </div>
-          <div class="tile">
-            <h3>🏹 The rights</h3>
-            <p>What rights are actually being protected?</p>
-          </div>
-          <div class="tile">
-            <h3>⛏️ The conflict</h3>
-            <p>What competing interests can limit or affect those rights?</p>
-          </div>
-          <div class="tile">
-            <h3>⚖️ Effectiveness</h3>
-            <p>Does the law work effectively in practice?</p>
-          </div>
+        <div class="question" style="padding:10px;background:#fff;border-left:0">
+          <iframe
+            width="100%"
+            height="900"
+            src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6fS7c4gGRkmuqb0LtA7PBw5uH7YVlS5AnH5vvNpRmc5UOENRMkhDUzhRUVAxMVZMNlk5WUYwTU00MyQlQCN0PWcu&embed=true"
+            frameborder="0"
+            marginwidth="0"
+            marginheight="0"
+            style="border:none;max-width:100%;border-radius:10px"
+            allowfullscreen>
+          </iframe>
         </div>
 
         <div class="question">
-          <label><strong>Write two questions you want the investigation to answer.</strong></label>
-          <textarea id="investigationQuestions" placeholder="Question 1...&#10;&#10;Question 2..."></textarea>
-        </div>
-
-        <div class="question">
-          <h3>🔓 Unlock the next investigation</h3>
-          <p>Save your initial position and questions. You will return to your original judgment at the end of the investigation to see whether the evidence changed your thinking.</p>
-          <button class="primary" onclick="finishInvestigation1()">Save & unlock Investigation 2 →</button>
+          <h3>🔓 Submit & unlock Investigation 2</h3>
+          <p><strong>Important:</strong> First click <strong>Submit</strong> inside the Microsoft Form above. Once you see the Form's confirmation message, click the button below to unlock the next investigation.</p>
+          <button class="primary" onclick="finishInvestigation1()">I have submitted Investigation 1 — unlock Investigation 2 →</button>
           <div id="finish1" class="feedback good"></div>
         </div>
       </div>
@@ -413,27 +392,15 @@ const names=["Start","Rights","Law","Case File","Evidence","Competing Tensions",
 const responses={};
 
 function finishInvestigation1(){
- const selected=document.querySelector('input[name="initial"]:checked');
- const reason=document.getElementById('initialReason').value.trim();
- const qs=document.getElementById('investigationQuestions').value.trim();
  const fb=document.getElementById('finish1');
- if(!selected || reason.length<20 || qs.length<10){
-   fb.style.display='block';
-   fb.className='feedback bad';
-   fb.textContent='Before continuing, select an initial position and provide your reasoning and two investigation questions.';
-   return;
- }
- responses.initialPosition=selected.value;
- responses.initialReason=reason;
- responses.investigationQuestions=qs;
- saveAll();
+ if(!confirm('Have you already clicked Submit in the Microsoft Form and seen the confirmation message?')) return;
  unlocked=Math.max(unlocked,2);
  localStorage.setItem('rightsCollideUnlocked',String(unlocked));
  fb.style.display='block';
  fb.className='feedback good';
- fb.textContent='Investigation 1 complete. Investigation 2 is now unlocked.';
+ fb.textContent='Investigation 1 marked complete. Investigation 2 is now unlocked.';
  update();
- setTimeout(()=>go(2),500);
+ setTimeout(()=>go(2),700);
 }
 function checkQ2(){
  const x=document.querySelector('input[name="q2"]:checked'), fb=document.getElementById('fb2');
