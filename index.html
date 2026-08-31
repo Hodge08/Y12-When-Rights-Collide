@@ -3,111 +3,70 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>When Rights Collide — Indigenous Rights</title>
+<title>When Rights Collide — Stage 2 Legal Studies</title>
 <style>
-:root{
-  --bg:#f4f1ea; --ink:#1f2933; --muted:#667085; --panel:#fffdf8;
-  --accent:#8b5e34; --accent2:#315c55; --gold:#c59645; --line:#ddd5c8;
-  --good:#2f6f55; --bad:#8d4b4b;
-}
-*{box-sizing:border-box}
-body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
-header{background:linear-gradient(135deg,#203d39,#315c55 55%,#7d5636);color:white;padding:42px 7vw 48px}
-header .eyebrow{letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;opacity:.8}
-h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1;margin:12px 0}
-header p{max-width:760px;font-size:1.08rem;opacity:.92}
-.container{max-width:1100px;margin:auto;padding:28px 22px 70px}
-.progress-wrap{background:white;border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:-24px;position:relative;box-shadow:0 10px 25px #0000000d}
-.progress{height:12px;background:#e7e1d7;border-radius:99px;overflow:hidden}
-.progress div{height:100%;background:var(--accent2);width:12.5%;transition:.3s}
-.progress-label{display:flex;justify-content:space-between;font-size:.9rem;color:var(--muted);margin-bottom:8px}
-nav{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0}
-nav button{border:1px solid var(--line);background:var(--panel);padding:10px 13px;border-radius:10px;cursor:pointer;color:var(--ink)}
-nav button.active{background:var(--accent2);color:white;border-color:var(--accent2)}
-section{display:none}.active-section{display:block}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;margin:16px 0;box-shadow:0 5px 18px #00000008}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.tile{padding:20px;border:1px solid var(--line);border-radius:14px;background:#fff;cursor:pointer}
-.tile:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0000000c}
-.tag{display:inline-block;background:#eee7da;border-radius:99px;padding:4px 9px;font-size:.78rem;color:#6b4b2c}
-.question{margin:20px 0;padding:18px;background:#f7f4ee;border-left:4px solid var(--gold);border-radius:8px}
-textarea,input[type=text]{width:100%;padding:12px;border:1px solid #cfc7ba;border-radius:10px;background:white;font:inherit}
-textarea{min-height:110px;resize:vertical}
-.option{display:block;margin:8px 0;padding:12px;border:1px solid var(--line);border-radius:10px;background:white;cursor:pointer}
-.option:hover{background:#f8f5ef}
-button.primary{background:var(--accent2);color:white;border:0;padding:12px 18px;border-radius:10px;font-weight:700;cursor:pointer}
-button.secondary{background:white;color:var(--ink);border:1px solid var(--line);padding:11px 16px;border-radius:10px;cursor:pointer}
-.feedback{margin-top:12px;padding:12px;border-radius:10px;display:none}
-.good{background:#e7f2eb;color:#24563f}.bad{background:#f6e8e8;color:#743b3b}
-.source{border-left:5px solid var(--accent);padding-left:16px}
-.evidence-bank{position:sticky;top:12px}
-.counter{font-size:2rem;font-weight:800;color:var(--accent2)}
-footer{text-align:center;color:var(--muted);padding:25px}
-.small{font-size:.9rem;color:var(--muted)}
-.verdict{font-size:1.2rem;font-weight:700}
+:root{--bg:#f4f1ea;--ink:#172b3a;--muted:#667085;--panel:#fffdf8;--accent:#8b5e34;--green:#315c55;--gold:#c59645;--line:#ddd5c8;--blue:#315b7a;--good:#2f6f55;--bad:#8d4b4b}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.58}header{background:linear-gradient(135deg,#203d39,#315c55 58%,#7d5636);color:white;padding:40px 7vw 48px}header .eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;opacity:.82}h1{font-size:clamp(2.2rem,5.5vw,4.3rem);line-height:1.02;margin:12px 0}header p{max-width:820px;font-size:1.08rem;opacity:.94}.container{max-width:1120px;margin:auto;padding:28px 20px 70px}.progress-wrap{background:white;border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:-24px;position:relative;box-shadow:0 10px 25px #0000000d}.progress{height:12px;background:#e7e1d7;border-radius:99px;overflow:hidden}.progress div{height:100%;background:var(--green);width:12.5%;transition:.3s}.progress-label{display:flex;justify-content:space-between;gap:15px;font-size:.9rem;color:var(--muted);margin-bottom:8px}nav{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0}nav button{border:1px solid var(--line);background:var(--panel);padding:10px 13px;border-radius:10px;cursor:pointer;color:var(--ink);font-weight:600}nav button.active{background:var(--green);color:white;border-color:var(--green)}nav button:disabled{cursor:pointer}section{display:none}.active-section{display:block}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;margin:16px 0;box-shadow:0 5px 18px #00000008}.card.tight{padding:18px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:14px}.tile{padding:20px;border:1px solid var(--line);border-radius:14px;background:#fff}.tile:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0000000c}.tag{display:inline-block;background:#eee7da;border-radius:99px;padding:4px 9px;font-size:.76rem;color:#6b4b2c;font-weight:700}.question{margin:20px 0;padding:18px;background:#f7f4ee;border-left:4px solid var(--gold);border-radius:8px}.callout{padding:18px;border-radius:12px;background:#eef5f3;border:1px solid #cbded8}.warning{background:#fff7e8;border-color:#ead39f}.path{border:2px solid var(--line);border-radius:16px;padding:22px;background:white}.path h3{margin-top:0}.path:hover{border-color:var(--green)}textarea,input[type=text]{width:100%;padding:12px;border:1px solid #cfc7ba;border-radius:10px;background:white;font:inherit}textarea{min-height:110px;resize:vertical}.option{display:block;margin:8px 0;padding:12px;border:1px solid var(--line);border-radius:10px;background:white;cursor:pointer}.option:hover{background:#f8f5ef}button.primary{background:var(--green);color:white;border:0;padding:12px 18px;border-radius:10px;font-weight:700;cursor:pointer}button.secondary{background:white;color:var(--ink);border:1px solid var(--line);padding:11px 16px;border-radius:10px;cursor:pointer}.feedback{margin-top:12px;padding:12px;border-radius:10px;display:none}.good{background:#e7f2eb;color:#24563f}.bad{background:#f6e8e8;color:#743b3b}.source{border-left:5px solid var(--accent);padding:14px 0 14px 16px;margin:14px 0;background:#fff}.source a{color:#275a77;font-weight:700}.small{font-size:.9rem;color:var(--muted)}.counter{font-size:2rem;font-weight:800;color:var(--green)}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{padding:7px 10px;border-radius:99px;background:#eee7da;font-size:.85rem}.rubric td,.rubric th{border:1px solid var(--line);padding:10px;vertical-align:top}.rubric{border-collapse:collapse;width:100%;background:#fff}.two-col{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}@media(max-width:800px){.two-col{grid-template-columns:1fr}.container{padding-left:12px;padding-right:12px}.card{padding:18px}nav{gap:6px}nav button{padding:9px 10px;font-size:.86rem}}footer{text-align:center;color:var(--muted);padding:25px}
+@media print{header,nav,.progress-wrap,button,.no-print{display:none!important}section{display:block!important}.card{box-shadow:none;break-inside:avoid}body{background:white}.container{max-width:none}}
 </style>
 </head>
 <body>
 <header>
-  <div class="eyebrow">Stage 2 Legal Studies • When Rights Collide</div>
-  <h1>Indigenous Rights</h1>
-  <p>Investigate how Australian law protects Aboriginal and Torres Strait Islander peoples' rights — and what happens when those rights collide with competing interests.</p>
+  <div class="eyebrow">Stage 2 Legal Studies • Final Assessment Inquiry</div>
+  <h1>When Rights Collide</h1>
+  <p>Investigate the relationship between Indigenous laws, rights and Australian law — then decide whether the legal system provides an appropriate response when rights, laws and competing interests collide.</p>
 </header>
-
 <div class="container">
   <div class="progress-wrap">
     <div class="progress-label"><span id="progressText">Investigation 1 of 8</span><span id="evidenceText">Evidence collected: 0</span></div>
     <div class="progress"><div id="progressBar"></div></div>
   </div>
-
   <nav id="nav"></nav>
-
   <main>
     <section id="s1" class="active-section">
       <div class="card">
-        <span class="tag">CASE FILE 01 • COUNTRY, CULTURE & DEVELOPMENT</span>
+        <span class="tag">TASK SHEET</span>
         <h2>Welcome, Stage 2 Legal Students.</h2>
-        <p>Welcome to your <strong>When Rights Collide Final Assessment Task</strong>. Over the next four weeks, you will investigate Indigenous rights, examine how Australian law protects these rights, explore real-world situations where rights and competing interests collide, and use your research and evidence to develop your own informed legal judgment.</p>
-
+        <p>Welcome to your <strong>When Rights Collide Final Assessment Task</strong>. Over the next four weeks, you will investigate Indigenous laws and rights, examine how Australian law has responded to them, explore real situations where legal and competing interests collide, and use evidence to develop your own informed legal judgment.</p>
         <div class="question">
           <h3>⚖️ The central inquiry</h3>
-          <p><strong>To what extent does the Australian legal system adequately protect the rights of Aboriginal and Torres Strait Islander peoples when those rights conflict with competing interests?</strong></p>
-          <p class="small">Don't try to answer this yet. Your job is to gather the evidence you need to answer it well.</p>
+          <p><strong>To what extent does Australian law appropriately recognise Indigenous laws and protect Indigenous rights when they come into conflict with competing legal, social and economic interests?</strong></p>
+          <p class="small">You are not expected to know the answer now. Your job is to investigate the question from more than one perspective and build an evidence-based judgment.</p>
         </div>
-
+        <div class="grid">
+          <div class="tile"><h3>Purpose</h3><p>Develop your ability to investigate legal issues, use authoritative evidence, analyse competing interests and make a justified legal judgment.</p></div>
+          <div class="tile"><h3>Task</h3><p>Complete the investigations, build an evidence bank, investigate a case pathway, evaluate the law and produce a 1000-word evaluative response.</p></div>
+          <div class="tile"><h3>Conditions</h3><p>Approximately four weeks. Individual work. Research is required. Your final response should use relevant legal authorities and evidence.</p></div>
+          <div class="tile"><h3>Final product</h3><p>A 1000-word evaluative legal response that answers the central inquiry and reaches a clear, supported judgment.</p></div>
+        </div>
+        <div class="callout">
+          <strong>How the website works</strong>
+          <p>Investigations unlock progressively. Investigation 1 is submitted through your school's Microsoft Forms system. The later sections are research and drafting scaffolds; use <strong>Save notes</strong> regularly and keep a copy of your work before leaving the site.</p>
+        </div>
+        <h3>🧭 Your investigation roadmap</h3>
+        <div class="chips">
+          <span class="chip">1. The Problem</span><span class="chip">2. Indigenous Laws & Rights</span><span class="chip">3. When Australian Law Arrived</span><span class="chip">4. Choose a Case Pathway</span><span class="chip">5. Evidence Vault</span><span class="chip">6. Competing Tensions</span><span class="chip">7. Law Reform</span><span class="chip">8. Final Judgment</span>
+        </div>
         <h3>🔎 Your first case</h3>
         <p>Imagine the following:</p>
-        <div class="card" style="background:#f7f4ee">
-          <span class="tag">SCENARIO</span>
+        <div class="card tight" style="background:#f7f4ee">
+          <span class="tag">OPENING SCENARIO</span>
           <h3>Country, Culture & Development</h3>
           <p>A mining company proposes a major project on land connected to an Aboriginal community. The project could create jobs, support the local economy and provide revenue to governments.</p>
           <p>Traditional Owners are concerned that the project could affect culturally significant places, connection to Country and their ability to exercise rights recognised under Australian law.</p>
           <p><strong>Both sides have legitimate interests. The question is how the law should respond when those interests collide.</strong></p>
+          <p class="small">This is your starting problem — not necessarily the pathway you will ultimately choose.</p>
         </div>
-
-        <h3>🧠 Your Investigation 1 Response</h3>
-        <p>Complete the three questions below. Your response is collected through your school's Microsoft Forms system, so your teacher can see your name and submission.</p>
-
-        <div class="question" style="text-align:center;padding:30px 20px;background:#f7fbff;border:1px solid #d9e8f5;border-radius:14px">
-          <div style="font-size:42px;margin-bottom:8px">📝</div>
-          <h3 style="margin-top:0">Complete Investigation 1</h3>
-          <p style="max-width:650px;margin:0 auto 20px">
-            Your three responses will be collected securely through your school's Microsoft Forms system.
-            Your name and school account will be recorded with your submission.
-          </p>
-          <a class="primary" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6fS7c4gGRkmuqb0LtA7PBw5uH7YVlS5AnH5vvNpRmc5UOENRMkhDUzhRUVAxMVZMNlk5WUYwTU00MyQlQCN0PWcu" target="_blank" rel="noopener"
-             style="display:inline-block;text-decoration:none">
-            Complete Investigation 1 →
-          </a>
-          <p style="font-size:.9em;color:#667;margin:18px auto 0;max-width:600px">
-            The form will open in a new tab. Complete all three questions and click <strong>Submit</strong>.
-            Then return to this website to unlock Investigation 2.
-          </p>
-        </div></div>
-
+        <h3>🧠 Investigation 1 Response</h3>
+        <p>Complete the three questions. Your response is collected through your school's Microsoft Forms system so your teacher can identify your submission.</p>
+        <div class="question" style="text-align:center;padding:30px 20px;background:#f7fbff;border:1px solid #d9e8f5">
+          <div style="font-size:42px">📝</div><h3>Complete Investigation 1</h3>
+          <p class="small">The form will open in a new tab. Complete all three questions and click <strong>Submit</strong>. Then return here.</p>
+          <a class="primary" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6fS7c4gGRkmuqb0LtA7PBw5uH7YVlS5AnH5vvNpRmc5UOENRMkhDUzhRUVAxMVZMNlk5WUYwTU00MyQlQCN0PWcu" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none">Complete Investigation 1 →</a>
+        </div>
         <div class="question">
           <h3>🔓 Return & unlock Investigation 2</h3>
-          <p><strong>Almost there:</strong> After you have submitted the Microsoft Form and seen the confirmation message, return here and click the button below.</p>
+          <p>Only click this after you have submitted the Form and seen its confirmation message.</p>
           <button class="primary" onclick="finishInvestigation1()">I have submitted Investigation 1 — unlock Investigation 2 →</button>
           <div id="finish1" class="feedback good"></div>
         </div>
@@ -116,392 +75,161 @@ footer{text-align:center;color:var(--muted);padding:25px}
 
     <section id="s2">
       <div class="card">
-        <span class="tag">INVESTIGATION 01</span>
-        <h2>What rights are we talking about?</h2>
-        <p>Explore each area before making a judgment.</p>
+        <span class="tag">INVESTIGATION 2 • INDIGENOUS LAWS & RIGHTS</span>
+        <h2>What rights — and what laws — are we talking about?</h2>
+        <p>A key distinction for this assessment is that <strong>Indigenous law is not simply another name for Australian law about Indigenous people</strong>. Indigenous legal traditions existed before colonisation and continue to influence community life. Australian law has, at different times and in different ways, denied, accommodated or recognised aspects of those laws and traditions.</p>
         <div class="grid">
-          <div class="tile"><h3>Self-determination</h3><p>Participation, choice and control over matters affecting Indigenous peoples.</p></div>
-          <div class="tile"><h3>Land & native title</h3><p>Legal recognition of traditional connections to land and waters.</p></div>
-          <div class="tile"><h3>Cultural rights</h3><p>Protection of culture, heritage, identity and connection to Country.</p></div>
-          <div class="tile"><h3>Participation</h3><p>The ability to be involved in decisions that affect Indigenous communities.</p></div>
+          <div class="tile"><h3>⚖️ Indigenous law & custom</h3><p>Rules, relationships, responsibilities, knowledge and practices connected to particular Indigenous societies. Avoid treating Indigenous law as one single uniform system.</p></div>
+          <div class="tile"><h3>🏞️ Land & native title</h3><p>Legal recognition of traditional connection to land and waters, including the development of native title after <em>Mabo (No 2)</em>.</p></div>
+          <div class="tile"><h3>🌿 Cultural rights</h3><p>Protection of culture, heritage, identity, Country and practices.</p></div>
+          <div class="tile"><h3>🗣️ Self-determination</h3><p>Participation and influence over decisions affecting Indigenous peoples, communities and futures.</p></div>
+          <div class="tile"><h3>🤝 Equality & non-discrimination</h3><p>Consider how equal treatment can interact with measures designed to address historical disadvantage or protect cultural identity.</p></div>
+          <div class="tile"><h3>⚔️ Criminal justice</h3><p>Explore the relationship between general criminal law, Indigenous customs, community authority, sentencing and over-representation.</p></div>
         </div>
-        <div class="question">
-          <strong>Knowledge check:</strong> Which statement best captures the idea of self-determination?
-          <label class="option"><input type="radio" name="q1" value="a"> Indigenous peoples can make any decision without government involvement.</label>
-          <label class="option"><input type="radio" name="q1" value="b"> Indigenous peoples have a right to participate in determining their political, economic, social and cultural futures.</label>
-          <label class="option"><input type="radio" name="q1" value="c"> Indigenous peoples automatically own all traditional land.</label>
-          <button class="secondary" onclick="checkQ1()">Check answer</button>
-          <div id="fb1" class="feedback"></div>
-        </div>
-        <button class="primary" onclick="complete(2)">Complete section →</button>
+        <div class="question"><h3>🧩 Legal reasoning checkpoint</h3><p><strong>Does legal recognition automatically mean effective protection?</strong></p><p>Give one reason why a right could exist in law but still be difficult to exercise in practice.</p><textarea id="r2"></textarea></div>
+        <div class="source"><strong>Read:</strong> <a href="https://www.alrc.gov.au/publication/recognition-of-aboriginal-customary-laws-alrc-report-31/7-the-scope-of-the-report/the-definition-of-aboriginal-customary-laws/" target="_blank">ALRC — Defining Aboriginal customary laws</a><p class="small">Useful for avoiding the assumption that there is one single, fixed form of Indigenous customary law.</p></div>
+        <button class="primary" onclick="saveAll();complete(2)">Save notes & complete Investigation 2 →</button>
       </div>
     </section>
 
     <section id="s3">
       <div class="card">
-        <span class="tag">INVESTIGATION 02</span>
-        <h2>How does Australian law protect rights?</h2>
-        <div class="grid">
-          <div class="tile"><h3>Native Title Act 1993 (Cth)</h3><p>Explore recognition of native title and the legal processes surrounding it.</p></div>
-          <div class="tile"><h3>Racial Discrimination Act 1975 (Cth)</h3><p>Consider how anti-discrimination law protects equality and responds to racial discrimination.</p></div>
-          <div class="tile"><h3>Mabo (No 2)</h3><p>Investigate the High Court's rejection of terra nullius and recognition of native title.</p></div>
-          <div class="tile"><h3>UN Declaration on the Rights of Indigenous Peoples</h3><p>Compare international recognition of Indigenous rights with domestic legal protection.</p></div>
+        <span class="tag">INVESTIGATION 3 • HISTORY & SOURCES OF LAW</span>
+        <h2>When Australian law arrived</h2>
+        <div class="two-col">
+          <div>
+            <h3>From non-recognition to partial recognition</h3>
+            <p>Following colonisation, British law was introduced as the governing legal system. The ALRC explains that Australia was treated as a “settled” colony and that no treaties were concluded with Aboriginal groups or arrangements made to acquire their land or regulate dealings with them.</p>
+            <p>For this assessment, the historical question is not simply <em>“Should culture be accommodated?”</em> It is also whether a legal system that historically denied recognition should now recognise Indigenous laws and rights in appropriate ways.</p>
+            <div class="source"><strong>Primary/authoritative starting point:</strong> <a href="https://www.alrc.gov.au/publication/recognition-of-aboriginal-customary-laws-alrc-report-31/4-aboriginal-customary-laws-and-anglo-australian-law-after-1788/australian-law-as-applied-to-aborigines/" target="_blank">ALRC — Australian Law as Applied to Aborigines</a></div>
+            <div class="source"><strong>Further reading:</strong> <a href="https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Research/Research_Papers/2022-23/Mabo" target="_blank">Parliamentary Library — Mabo: legal and social history</a></div>
+          </div>
+          <div>
+            <div class="callout"><strong>Legal reasoning checkpoint</strong><p><strong>Why does history matter?</strong></p><p>Does past non-recognition strengthen an argument that reform is needed today? Explain.</p><textarea id="history1"></textarea></div>
+            <div class="callout" style="margin-top:14px"><strong>What changed?</strong><p>Compare <em>Mabo (No 2)</em> with the legal position before 1992. What does the change reveal about the relationship between Indigenous law/custom and Australian law?</p><textarea id="history2"></textarea></div>
+          </div>
         </div>
-        <div class="question">
-          <strong>Think like a Legal Studies student:</strong>
-          <p>Is recognition of a right the same as effective protection of that right?</p>
-          <textarea id="r1" placeholder="Write your initial legal reasoning..."></textarea>
-        </div>
-        <button class="primary" onclick="saveResponse('r1'); complete(3)">Save & continue →</button>
+        <div class="question"><h3>Timeline challenge</h3><p>Put these developments into a legal story: <strong>colonisation → non-recognition → land rights/customary-law reform debates → Mabo (No 2) → Native Title Act 1993 → contemporary debates about recognition, self-determination and justice.</strong></p><p class="small">Your goal is to explain the significance of the changes, not merely list dates.</p></div>
+        <button class="primary" onclick="saveAll();complete(3)">Save historical analysis & continue →</button>
       </div>
     </section>
 
     <section id="s4">
       <div class="card">
-        <span class="tag">CASE FILE 001 • LAND & NATIVE TITLE</span>
-        <h2>Country vs Development</h2>
-        <p class="small">Your job is not to decide whether development is “good” or “bad”. Your job is to investigate how the law manages a conflict between Indigenous rights and competing interests.</p>
-
-        <div class="question">
-          <h3>🔎 The legal problem</h3>
-          <p>A mining company proposes exploration and mining activity on land where a registered native title claim exists. The proposed project could create employment, generate economic activity and provide revenue to governments. Traditional Owners are concerned about the impact on Country, cultural practices and their ability to exercise native title rights.</p>
-          <p><strong>Your inquiry:</strong> Does the legal system provide an appropriate balance between Indigenous rights and competing economic and development interests?</p>
-        </div>
-
-        <h3>Stage 1 — Make your initial judgment</h3>
-        <div class="question">
-          <strong>Before looking at the evidence, which position seems strongest?</strong>
-          <label class="option"><input type="radio" name="verdict" value="rights"> Indigenous rights should take priority.</label>
-          <label class="option"><input type="radio" name="verdict" value="balance"> The law should seek a balance between the competing interests.</label>
-          <label class="option"><input type="radio" name="verdict" value="development"> Development interests should take priority.</label>
-          <label class="option"><input type="radio" name="verdict" value="unsure"> I am unsure.</label>
-          <textarea id="r2" placeholder="Explain your initial position in 50–75 words."></textarea>
-        </div>
-
-        <h3>Stage 2 — What does “native title” actually mean?</h3>
+        <span class="tag">INVESTIGATION 4 • CHOOSE YOUR CASE PATHWAY</span>
+        <h2>Now choose the direction of your investigation.</h2>
+        <p>You will investigate one pathway in greater depth. Both pathways return to the same central inquiry, so your choice should be based on which legal problem you find most interesting and which gives you the strongest opportunity to make a judgment.</p>
         <div class="grid">
-          <div class="tile">
-            <span class="tag">LEGAL FOUNDATION</span>
-            <h3>Mabo (No 2)</h3>
-            <p>The High Court recognised native title and rejected the legal doctrine of terra nullius.</p>
-            <button class="secondary" onclick="window.open('https://aiatsis.gov.au/explore/mabo-case','_blank')">Open AIATSIS case summary ↗</button>
+          <div class="path">
+            <span class="tag">PATH A</span><h3>🏞️ Country, Culture & Development</h3>
+            <p><strong>Core problem:</strong> How should Australian law balance Indigenous rights, native title and cultural heritage with mining, infrastructure and economic development?</p>
+            <p><strong>Possible lines of inquiry:</strong></p><ul><li>Native title and the legacy of <em>Mabo (No 2)</em></li><li>Future acts and the right to negotiate</li><li>Cultural heritage and protection of Country</li><li>Economic development and competing interests</li><li>Whether consultation amounts to meaningful participation</li></ul>
+            <p><strong>Cases to investigate:</strong> <em>Mabo (No 2)</em>; <em>Wik</em>; a contemporary native title or cultural heritage dispute.</p>
           </div>
-          <div class="tile">
-            <span class="tag">LEGISLATION</span>
-            <h3>Native Title Act 1993 (Cth)</h3>
-            <p>The Act recognises and protects native title and establishes processes for claims and future dealings affecting native title.</p>
-            <button class="secondary" onclick="window.open('https://www.legislation.gov.au/C2004A04665/latest','_blank')">Open legislation ↗</button>
-          </div>
-          <div class="tile">
-            <span class="tag">CURRENT PROCESS</span>
-            <h3>Future acts</h3>
-            <p>Mining and exploration can trigger statutory procedures. In some circumstances, native title parties have a right to negotiate.</p>
-            <button class="secondary" onclick="window.open('https://www.nntt.gov.au/future-acts/negotiations','_blank')">Open NNTT guide ↗</button>
+          <div class="path">
+            <span class="tag">PATH B</span><h3>⚖️ Indigenous Law & Community Justice</h3>
+            <p><strong>Core problem:</strong> To what extent should Australian law recognise Indigenous customary laws and community-based approaches while maintaining equality, rights and the rule of law?</p>
+            <p><strong>Possible lines of inquiry:</strong></p><ul><li>Historical non-recognition of Indigenous law</li><li>Customary law and the criminal justice system</li><li>Community-led justice, diversion and sentencing</li><li>Self-determination and participation</li><li>Equality before the law versus culturally responsive justice</li></ul>
+            <p><strong>Cases/materials to investigate:</strong> <em>R v Jack Congo Murrell</em>; ALRC Report 31; Royal Commission into Aboriginal Deaths in Custody; contemporary Indigenous justice initiatives.</p>
           </div>
         </div>
-
-        <div class="question">
-          <h3>🧠 Knowledge check</h3>
-          <p>Which statement is the most legally accurate?</p>
-          <label class="option"><input type="radio" name="q2" value="a"> Native title gives Traditional Owners an automatic veto over every development proposal.</label>
-          <label class="option"><input type="radio" name="q2" value="b"> Native title is simply the same as ordinary freehold ownership.</label>
-          <label class="option"><input type="radio" name="q2" value="c"> The Native Title Act establishes procedures for dealing with acts that affect native title, including negotiation in circumstances where the statutory right to negotiate applies.</label>
-          <label class="option"><input type="radio" name="q2" value="d"> Native title exists only where Parliament creates a new property right after a successful claim.</label>
-          <button class="secondary" onclick="checkQ2()">Check answer</button>
-          <div id="fb2" class="feedback"></div>
-        </div>
-
-        <h3>Stage 3 — Investigate the legal process</h3>
-        <div class="card source">
-          <span class="tag">SOURCE A • NATIONAL NATIVE TITLE TRIBUNAL</span>
-          <h3>The Right to Negotiate</h3>
-          <p>The National Native Title Tribunal explains that, for certain future acts such as the grant of mining or exploration tenements, the Native Title Act can give native title parties a right to negotiate. The right to negotiate is <strong>not itself a right to stop the future act</strong>; it creates a legal process for participation and negotiation.</p>
-          <button class="secondary" onclick="window.open('https://www.nntt.gov.au/future-acts/negotiations','_blank')">Read the full source ↗</button>
-
-          <div class="question">
-            <label><strong>1. What legal protection does this source identify?</strong></label>
-            <textarea id="a1"></textarea>
-            <label><strong>2. What does the source suggest native title parties can do — and what can they not automatically do?</strong></label>
-            <textarea id="a2"></textarea>
-            <label><strong>3. Does this appear to provide strong protection, limited protection, or a balance? Explain.</strong></label>
-            <textarea id="a3"></textarea>
-          </div>
-          <button class="primary" onclick="saveSource('A');">Save Source A evidence</button>
-        </div>
-
-        <div class="card source">
-          <span class="tag">SOURCE B • AIATSIS</span>
-          <h3>Mabo and the recognition of native title</h3>
-          <p>AIATSIS explains that the Mabo decision overturned the doctrine of terra nullius and recognised traditional rights to land according to Indigenous laws and customs. The decision was followed by the Native Title Act 1993 (Cth).</p>
-          <button class="secondary" onclick="window.open('https://aiatsis.gov.au/explore/mabo-case','_blank')">Read the full source ↗</button>
-
-          <div class="question">
-            <label><strong>1. What changed as a result of Mabo?</strong></label>
-            <textarea id="b1"></textarea>
-            <label><strong>2. Why is this an example of the legal system protecting Indigenous rights?</strong></label>
-            <textarea id="b2"></textarea>
-            <label><strong>3. What question does Mabo leave unresolved about the effectiveness of native title today?</strong></label>
-            <textarea id="b3"></textarea>
-          </div>
-          <button class="primary" onclick="saveSource('B');">Save Source B evidence</button>
-        </div>
-
-        <div class="card source">
-          <span class="tag">SOURCE C • HUMAN RIGHTS PERSPECTIVE</span>
-          <h3>Is recognition enough?</h3>
-          <p>The Australian Human Rights Commission's 2026 assessment argues that reform to the Native Title Act and heritage laws is needed to ensure First Peoples have an effective voice and control over actions on traditional lands. It identifies concerns about evidentiary requirements, procedural protections and cultural heritage protections.</p>
-          <button class="secondary" onclick="window.open('https://humanrights.gov.au/know-your-rights/understanding-human-rights/Australian-Human-Rights-Assessment-2026/first-peoples','_blank')">Read the full source ↗</button>
-
-          <div class="question">
-            <label><strong>1. What weakness in the current legal system does this source identify?</strong></label>
-            <textarea id="c1"></textarea>
-            <label><strong>2. Why is this source useful for an evaluative response?</strong></label>
-            <textarea id="c2"></textarea>
-            <label><strong>3. What limitation should you consider when using this source?</strong></label>
-            <textarea id="c3"></textarea>
-          </div>
-          <button class="primary" onclick="saveSource('C');">Save Source C evidence</button>
-        </div>
-
-        <div class="question">
-          <h3>⚖️ Your legal evaluation so far</h3>
-          <p>Complete this sentence using at least <strong>two different sources</strong>:</p>
-          <p><em>“The native title system provides meaningful protection for Indigenous rights because…, however its effectiveness is limited by…”</em></p>
-          <textarea id="caseEval"></textarea>
-        </div>
-
-        <div class="question">
-          <h3>🔁 Return to your initial position</h3>
-          <p>Has the evidence changed your view?</p>
-          <label class="option"><input type="radio" name="change" value="yes"> Yes — my view has changed.</label>
-          <label class="option"><input type="radio" name="change" value="no"> No — my view is stronger.</label>
-          <label class="option"><input type="radio" name="change" value="mixed"> My view is more nuanced than before.</label>
-          <textarea id="caseChange" placeholder="Explain what evidence changed or strengthened your thinking."></textarea>
-        </div>
-
-        <button class="primary" onclick="saveCase1(); complete(4)">Complete Case File 1 →</button>
+        <div class="question"><h3>🎯 Make your choice</h3><label class="option"><input type="radio" name="path" value="A"> Path A — Country, Culture & Development</label><label class="option"><input type="radio" name="path" value="B"> Path B — Indigenous Law & Community Justice</label><textarea id="pathReason" placeholder="Explain why this pathway will help you investigate the central inquiry."></textarea></div>
+        <button class="primary" onclick="choosePath()">Save my pathway & unlock Evidence Vault →</button>
+        <div id="pathFeedback" class="feedback good"></div>
       </div>
     </section>
 
     <section id="s5">
       <div class="card">
-        <span class="tag">EVIDENCE VAULT</span>
-        <h2>Your Indigenous Land Rights Evidence Bank</h2>
-        <p>Good Legal Studies research is not just collecting facts. Each piece of evidence should have a job: establish the law, demonstrate effectiveness, expose a limitation, support a counterargument, or justify reform.</p>
-
+        <span class="tag">INVESTIGATION 5 • EVIDENCE VAULT</span>
+        <h2>Build evidence that has a job.</h2>
+        <p>Good Legal Studies research is not a pile of facts. Every source should help you establish the law, demonstrate effectiveness, identify a limitation, develop a counterargument or justify reform.</p>
+        <div class="callout"><strong>Source hierarchy</strong><p>Start with legislation, judgments, government/Parliamentary Library material, law reform bodies and reputable Indigenous organisations. Use general websites as starting points, then verify important claims against authoritative sources.</p></div>
         <div class="grid">
-          <div class="card">
-            <div class="counter" id="sourceCount">0</div>
-            <strong>Sources saved</strong>
-            <p class="small">Aim for a balance of legal, government, Indigenous and critical perspectives.</p>
-          </div>
-          <div class="card">
-            <div class="counter">3</div>
-            <strong>Core sources</strong>
-            <p class="small">Mabo • Native Title Act/NNTT • Human Rights perspective</p>
-          </div>
+          <div class="tile"><h3>🟢 Recognition/protection</h3><p>What evidence suggests Australian law recognises or protects Indigenous rights/laws?</p><textarea id="evFor"></textarea></div>
+          <div class="tile"><h3>🔴 Limits/weaknesses</h3><p>What evidence suggests protection is incomplete, difficult to access or ineffective?</p><textarea id="evAgainst"></textarea></div>
+          <div class="tile"><h3>🔵 Competing interests</h3><p>What legitimate interest conflicts with the Indigenous right or law?</p><textarea id="evTension"></textarea></div>
+          <div class="tile"><h3>🟣 Reform</h3><p>What change has been proposed or could reasonably be proposed?</p><textarea id="evReform"></textarea></div>
         </div>
-
-        <div class="card">
-          <h3>🟢 Evidence supporting legal protection</h3>
-          <div id="bankFor">No evidence saved yet.</div>
+        <div class="question"><h3>📚 Add a key source</h3><input type="text" id="srcName" placeholder="Source / case / legislation"><input type="text" id="srcLink" placeholder="Link (optional)" style="margin-top:10px"><textarea id="srcUse" placeholder="What does this source prove, challenge or help you evaluate?"></textarea><button class="secondary" onclick="addSource()">Add source to my bank</button></div>
+        <div class="card tight"><strong>Sources worth starting with</strong>
+          <div class="source"><a href="https://www.alrc.gov.au/publication/recognition-of-aboriginal-customary-laws-alrc-report-31/" target="_blank">ALRC Report 31 — Recognition of Aboriginal Customary Laws</a><p class="small">The major law reform inquiry into whether and how Aboriginal customary laws should be recognised.</p></div>
+          <div class="source"><a href="https://www.alrc.gov.au/publication/recognition-of-aboriginal-customary-laws-alrc-report-31/17-aboriginal-customary-laws-and-the-criminal-justice-system/the-interaction-of-aboriginal-customary-laws-and-the-criminal-law/" target="_blank">ALRC — Customary law and criminal law</a><p class="small">Useful for analysing whether recognition should modify, rather than displace, the general criminal law.</p></div>
+          <div class="source"><a href="https://www.hobartlegal.org.au/handbook/rights-disability-and-access/indigenous-law/what-is-indigenous-law/" target="_blank">Hobart Community Legal Service — What is Indigenous Law?</a><p class="small">A student-friendly starting point for distinguishing Indigenous law from Australian law.</p></div>
+          <div class="source"><a href="https://www.hobartlegal.org.au/handbook/rights-disability-and-access/indigenous-law/indigenous-australians-and-the-criminal-law/" target="_blank">Hobart Community Legal Service — Indigenous Australians and the Criminal Law</a><p class="small">Useful for the criminal justice pathway, including community participation and diversion.</p></div>
         </div>
-        <div class="card">
-          <h3>🔴 Evidence demonstrating limitations</h3>
-          <div id="bankAgainst">No evidence saved yet.</div>
-        </div>
-        <div class="card">
-          <h3>🔵 Evidence that could support reform</h3>
-          <div id="bankReform">No evidence saved yet.</div>
-        </div>
-
-        <div class="question">
-          <h3>Source evaluation challenge</h3>
-          <p>Rank the three sources you used in Case File 1 from <strong>most legally authoritative</strong> to <strong>least legally authoritative</strong>. Then explain why authority matters when making an evaluative judgment.</p>
-          <textarea id="sourceRank"></textarea>
-        </div>
-        <button class="primary" onclick="saveAll(); updateBank(); complete(5)">Save evidence bank →</button>
+        <div class="question"><strong>Source evaluation challenge:</strong><p>Which source in your bank is the most legally authoritative? Which is most useful for understanding lived experience or community perspectives? Why might you need both?</p><textarea id="sourceEval"></textarea></div>
+        <button class="primary" onclick="saveAll();updateBank();complete(5)">Save evidence & continue →</button>
       </div>
     </section>
 
     <section id="s6">
       <div class="card">
-        <span class="tag">COMPETING TENSIONS</span>
-        <h2>Build both sides of the argument.</h2>
+        <span class="tag">INVESTIGATION 6 • COMPETING TENSIONS</span>
+        <h2>Build the strongest argument on both sides.</h2>
+        <p>A legal judgment is stronger when you can explain the best argument against your own position.</p>
         <div class="grid">
-          <div class="card">
-            <h3>🟢 Argument: protection is effective</h3>
-            <textarea id="r6" placeholder="Use evidence from your evidence bank..."></textarea>
-          </div>
-          <div class="card">
-            <h3>🔴 Argument: protection is limited</h3>
-            <textarea id="r7" placeholder="Use evidence from your evidence bank..."></textarea>
-          </div>
+          <div class="card tight"><h3>🟢 Argument: the law provides meaningful protection</h3><textarea id="r6" placeholder="Use at least two pieces of evidence and explain their legal significance."></textarea></div>
+          <div class="card tight"><h3>🔴 Argument: the law remains limited</h3><textarea id="r7" placeholder="Use at least two pieces of evidence and explain the limitation."></textarea></div>
         </div>
-        <div class="question">
-          <strong>Evaluation challenge</strong>
-          <p>Which argument is stronger, and why? Your answer should consider the quality of the evidence, legal authority, impact and limitations.</p>
-          <textarea id="r8"></textarea>
-        </div>
-        <button class="primary" onclick="saveAll(); complete(6)">Save evaluation →</button>
+        <div class="question"><h3>⚖️ Rights collision matrix</h3><p>Complete this for your chosen pathway.</p><textarea id="matrix" placeholder="Indigenous right/law → competing interest → legal response → strength of response → limitation → your judgment"></textarea></div>
+        <div class="question"><strong>Evaluation challenge</strong><p>Which argument is ultimately stronger? Consider legal authority, effectiveness, fairness, practical impact, consistency with equality/rule of law and the perspectives of affected communities.</p><textarea id="r8"></textarea></div>
+        <button class="primary" onclick="saveAll();complete(6)">Save evaluation →</button>
       </div>
     </section>
 
     <section id="s7">
       <div class="card">
-        <span class="tag">REFORM LAB</span>
+        <span class="tag">INVESTIGATION 7 • LAW REFORM</span>
         <h2>If the law has weaknesses, what should change?</h2>
-        <p>Legal reform is not automatically a good thing. A strong Legal Studies response considers consequences and competing interests.</p>
+        <p>Do not assume reform is automatically better. A strong response considers whether a proposed change would actually improve legal protection while respecting competing rights and interests.</p>
         <div class="grid">
           <div class="tile"><h3>Legislative reform</h3><p>Change an existing Act or introduce new legislation.</p></div>
-          <div class="tile"><h3>Constitutional change</h3><p>Consider whether constitutional recognition or amendment could address a weakness.</p></div>
-          <div class="tile"><h3>Participation</h3><p>Increase Indigenous involvement in decision-making.</p></div>
-          <div class="tile"><h3>Enforcement</h3><p>Strengthen implementation, compliance or remedies.</p></div>
+          <div class="tile"><h3>Recognition within existing law</h3><p>Increase accommodation of Indigenous laws/custom through courts, procedure or specific statutory protections.</p></div>
+          <div class="tile"><h3>Participation & self-determination</h3><p>Increase Indigenous decision-making power in matters affecting communities, Country and justice.</p></div>
+          <div class="tile"><h3>Community-controlled justice</h3><p>Consider diversion, sentencing, rehabilitation and local participation while retaining appropriate legal safeguards.</p></div>
         </div>
         <div class="question">
-          <label><strong>What reform would you recommend?</strong></label>
-          <input type="text" id="reform">
-          <label><strong>What would it improve?</strong></label>
-          <textarea id="reform2"></textarea>
-          <label><strong>What competing interest or unintended consequence might arise?</strong></label>
-          <textarea id="reform3"></textarea>
+          <label><strong>What reform would you recommend?</strong></label><textarea id="reform"></textarea>
+          <label><strong>What legal weakness would it address?</strong></label><textarea id="reform2"></textarea>
+          <label><strong>Why is this reform likely to be effective?</strong></label><textarea id="reformEffect"></textarea>
+          <label><strong>What competing interest, legal principle or unintended consequence could arise?</strong></label><textarea id="reform3"></textarea>
         </div>
-        <button class="primary" onclick="saveAll(); complete(7)">Save reform proposal →</button>
+        <div class="source"><strong>Law reform evidence:</strong> The ALRC concluded that appropriate recognition of Aboriginal customary laws could be consistent with equality and human rights, but preferred specific forms of recognition rather than a general replacement or exclusion of Australian law.</div>
+        <button class="primary" onclick="saveAll();complete(7)">Save reform proposal →</button>
       </div>
     </section>
 
     <section id="s8">
       <div class="card">
-        <span class="tag">FINAL JUDGMENT</span>
-        <h2>Return to your original verdict.</h2>
-        <p>You began with an initial position. Now make a judgment based on the evidence you have collected.</p>
-        <div class="question">
-          <strong>Evaluative question</strong>
-          <p class="verdict">To what extent does the Australian legal system adequately protect the rights of Aboriginal and Torres Strait Islander peoples when those rights conflict with competing interests?</p>
-          <textarea id="final" placeholder="Write your final evaluative response here. In the finished assessment version, this will become the formal student response area."></textarea>
-        </div>
-        <button class="primary" onclick="saveAll(); alert('Prototype saved in this browser. Next build: source links, richer case files, automatic evidence bank, teacher view and assessment-ready export.')">Save final response</button>
+        <span class="tag">FINAL JUDGMENT • 1000 WORDS</span>
+        <h2>Build your final legal judgment.</h2>
+        <p>You began with an initial position. Now return to the central inquiry and make a judgment based on the evidence you have investigated.</p>
+        <div class="question"><h3>Final question</h3><p class="verdict"><strong>To what extent does Australian law appropriately recognise Indigenous laws and protect Indigenous rights when they come into conflict with competing legal, social and economic interests?</strong></p></div>
+        <div class="callout"><h3>Suggested 1000-word structure</h3><ol><li><strong>Introduction (100–150 words):</strong> define the issue, establish your argument and preview your judgment.</li><li><strong>Body 1:</strong> explain the historical/legal foundation and how Australian law has responded.</li><li><strong>Body 2:</strong> analyse your chosen case/pathway using authoritative legal evidence.</li><li><strong>Body 3:</strong> analyse the strongest competing interest and limitations of legal protection.</li><li><strong>Body 4:</strong> evaluate a reform or alternative approach and its consequences.</li><li><strong>Conclusion (100–150 words):</strong> directly answer “to what extent” and justify your final judgment.</li></ol></div>
+        <div class="question"><h3>Before you write</h3><div class="chips"><span class="chip">☐ Clear legal judgment</span><span class="chip">☐ Relevant cases</span><span class="chip">☐ Legislation / legal authority</span><span class="chip">☐ Indigenous perspective/evidence</span><span class="chip">☐ Competing interest</span><span class="chip">☐ Evaluation, not just description</span><span class="chip">☐ Law reform</span><span class="chip">☐ Clear conclusion</span></div></div>
+        <div class="question"><h3>Essay planning scaffold</h3><label><strong>My overall judgment:</strong></label><textarea id="finalThesis"></textarea><label><strong>Best evidence for my judgment:</strong></label><textarea id="finalEvidence"></textarea><label><strong>Strongest counterargument:</strong></label><textarea id="finalCounter"></textarea><label><strong>How I will respond to the counterargument:</strong></label><textarea id="finalResponse"></textarea><label><strong>My conclusion in one sentence:</strong></label><textarea id="finalConclusion"></textarea></div>
+        <div class="question"><h3>✍️ 1000-word draft space</h3><textarea id="final" style="min-height:420px" placeholder="Draft your final response here. Keep a separate copy in Word/OneDrive/Teams as well."></textarea></div>
+        <button class="primary" onclick="saveAll();alert('Your draft has been saved in this browser. Keep a separate copy in Word, OneDrive or Teams before submitting.')">Save final draft</button>
+        <button class="secondary" onclick="window.print()">Print / Save investigation notes</button>
       </div>
     </section>
   </main>
 </div>
-<footer>
-  Prototype v0.2 • Built for collaborative development • Stage 2 Legal Studies
-  <br><button class="secondary" onclick="if(confirm('Reset the student progress on this browser?')){localStorage.removeItem('rightsCollideUnlocked');localStorage.removeItem('rightsCollideEvidence');location.reload();}">Reset prototype progress</button>
-</footer>
-
+<footer>When Rights Collide • Stage 2 Legal Studies • Student inquiry website<br><span class="small">Website notes are stored in this browser only. Microsoft Forms is used for the official Investigation 1 response.</span><br><button class="secondary no-print" onclick="if(confirm('Reset this browser\'s saved progress and notes?')){localStorage.clear();location.reload();}">Reset prototype progress</button></footer>
 <script>
-let current=1, evidence=0;
-const names=["Start","Rights","Law","Case File","Evidence","Competing Tensions","Reform","Final Judgment"];
-const responses={};
-
-function finishInvestigation1(){
- const fb=document.getElementById('finish1');
- if(!confirm('Have you already clicked Submit in the Microsoft Form and seen the confirmation message?')) return;
- unlocked=Math.max(unlocked,2);
- localStorage.setItem('rightsCollideUnlocked',String(unlocked));
- fb.style.display='block';
- fb.className='feedback good';
- fb.textContent='Investigation 1 marked complete. Investigation 2 is now unlocked.';
- update();
- setTimeout(()=>go(2),700);
-}
-function checkQ2(){
- const x=document.querySelector('input[name="q2"]:checked'), fb=document.getElementById('fb2');
- fb.style.display='block';
- if(x && x.value==='c'){
-   fb.className='feedback good';
-   fb.textContent='Correct. The right to negotiate is a statutory procedural protection that applies in specified circumstances; it is not an automatic veto.';
- } else {
-   fb.className='feedback bad';
-   fb.textContent='Not quite. The key distinction is between having a legal right to negotiate and having an automatic right to prevent a future act.';
- }
-}
-function saveSource(letter){
- const fields = letter==='A' ? ['a1','a2','a3'] : letter==='B' ? ['b1','b2','b3'] : ['c1','c2','c3'];
- fields.forEach(id=>{const el=document.getElementById(id); if(el) responses[id]=el.value;});
- let list=JSON.parse(localStorage.getItem('rightsCollideEvidence')||'[]');
- if(!list.includes(letter)) list.push(letter);
- localStorage.setItem('rightsCollideEvidence',JSON.stringify(list));
- document.getElementById('evidenceText').textContent=`Evidence collected: ${list.length}`;
- alert(`Source ${letter} saved. You can now use it in your evaluation.`);
-}
-function saveCase1(){
- saveResponse('r2');
- ['caseEval','caseChange','sourceRank'].forEach(id=>{const el=document.getElementById(id);if(el)responses[id]=el.value;});
- saveAll();
- updateBank();
-}
-function updateBank(){
- const list=JSON.parse(localStorage.getItem('rightsCollideEvidence')||'[]');
- const labels={A:'Source A — NNTT Right to Negotiate',B:'Source B — AIATSIS / Mabo',C:'Source C — Australian Human Rights Commission 2026'};
- const el=document.getElementById('sourceCount');
- if(el) el.textContent=list.length;
- const forEl=document.getElementById('bankFor'), againstEl=document.getElementById('bankAgainst'), reformEl=document.getElementById('bankReform');
- if(!forEl) return;
- forEl.innerHTML=list.length ? list.map(x=>`<div class="option"><strong>${labels[x]}</strong><br><span class="small">Use this to demonstrate legal recognition/protection.</span></div>`).join('') : 'No evidence saved yet.';
- againstEl.innerHTML=list.includes('A') || list.includes('C') ? ['A','C'].filter(x=>list.includes(x)).map(x=>`<div class="option"><strong>${labels[x]}</strong><br><span class="small">Use this to investigate limitations of procedural protection or effectiveness.</span></div>`).join('') : 'No evidence saved yet.';
- reformEl.innerHTML=list.includes('C') ? `<div class="option"><strong>${labels.C}</strong><br><span class="small">Use this to investigate arguments for reform of native title and heritage protections.</span></div>` : 'No evidence saved yet.';
-}
-let unlocked = parseInt(localStorage.getItem('rightsCollideUnlocked') || '1', 10);
-
-function init(){
- const nav=document.getElementById('nav');
- names.forEach((n,i)=>{
-   const b=document.createElement('button');
-   b.id=`nav${i+1}`;
-   b.onclick=()=>go(i+1);
-   nav.appendChild(b);
- });
- update();
-}
-function go(n){
- if(n>unlocked){
-   alert(`🔒 Investigation ${n} is locked. Complete Investigation ${n-1} first.`);
-   return;
- }
- current=n;
- for(let i=1;i<=8;i++) document.getElementById('s'+i).classList.remove('active-section');
- document.getElementById('s'+n).classList.add('active-section');
- update();
- window.scrollTo({top:0,behavior:'smooth'});
-}
-function update(){
- document.querySelectorAll('#nav button').forEach((b,i)=>{
-   const n=i+1;
-   b.textContent = n<=unlocked ? `${n}. ${names[i]}` : `🔒 ${n}. ${names[i]}`;
-   b.classList.toggle('active',n===current);
-   b.disabled=false;
-   b.style.opacity=n<=unlocked ? '1' : '.55';
- });
- document.getElementById('progressText').textContent=`Investigation ${current} of 8`;
- document.getElementById('evidenceText').textContent=`Evidence collected: ${evidence}`;
- document.getElementById('progressBar').style.width=(current/8*100)+'%';
-}
-function complete(n){
- if(n>=unlocked && unlocked<8) unlocked=n+1;
- localStorage.setItem('rightsCollideUnlocked', String(unlocked));
- go(Math.min(n+1,8));
-}
-function checkQ1(){
- const x=document.querySelector('input[name="q1"]:checked'), fb=document.getElementById('fb1');
- fb.style.display='block';
- if(x && x.value==='b'){fb.className='feedback good';fb.textContent='Correct. Self-determination concerns Indigenous peoples’ participation, choice and control over matters affecting their communities and futures.'}
- else {fb.className='feedback bad';fb.textContent='Not quite. Revisit the idea of participation, choice and control.'}
-}
-function saveResponse(id){responses[id]=document.getElementById(id).value}
-function saveAll(){
- ['r1','r2','r3','r4','r5','r6','r7','r8','reform','reform2','reform3','final'].forEach(id=>{
-   const el=document.getElementById(id); if(el) responses[id]=el.value;
- });
- localStorage.setItem('rightsCollidePrototype',JSON.stringify(responses));
-}
-function addEvidence(){
- evidence++;
- document.getElementById('evfb').style.display='block';
- document.getElementById('evfb').textContent='Evidence saved to your evidence bank. In the next version, this will become a visible, sortable evidence collection.';
- saveAll(); update();
-}
+let current=1;let evidence=0;let unlocked=parseInt(localStorage.getItem('rightsCollideUnlocked')||'1',10);let responses=JSON.parse(localStorage.getItem('rightsCollidePrototype')||'{}');
+const names=['Task Sheet','Rights & Law','History','Case Pathway','Evidence Vault','Competing Tensions','Law Reform','Final Judgment'];
+function init(){const nav=document.getElementById('nav');names.forEach((n,i)=>{const b=document.createElement('button');b.id='nav'+(i+1);b.onclick=()=>go(i+1);nav.appendChild(b)});loadAll();update();updateBank();}
+function finishInvestigation1(){if(!confirm('Have you already clicked Submit in the Microsoft Form and seen the confirmation message?'))return;unlocked=Math.max(unlocked,2);localStorage.setItem('rightsCollideUnlocked',String(unlocked));const fb=document.getElementById('finish1');fb.style.display='block';fb.textContent='Investigation 1 submitted. Investigation 2 is now unlocked.';update();setTimeout(()=>go(2),500)}
+function choosePath(){const x=document.querySelector('input[name="path"]:checked');const fb=document.getElementById('pathFeedback');if(!x){fb.className='feedback bad';fb.style.display='block';fb.textContent='Choose a pathway before continuing.';return}responses.path=x.value;responses.pathReason=document.getElementById('pathReason').value;saveAll();unlocked=Math.max(unlocked,5);localStorage.setItem('rightsCollideUnlocked',String(unlocked));fb.className='feedback good';fb.style.display='block';fb.textContent='Pathway saved. Evidence Vault is now unlocked.';update();setTimeout(()=>go(5),500)}
+function go(n){if(n>unlocked){alert('🔒 This section is locked. Complete the previous investigation first.');return}current=n;for(let i=1;i<=8;i++)document.getElementById('s'+i).classList.remove('active-section');document.getElementById('s'+n).classList.add('active-section');update();window.scrollTo({top:0,behavior:'smooth'})}
+function update(){document.querySelectorAll('#nav button').forEach((b,i)=>{const n=i+1;b.textContent=n<=unlocked?`${n}. ${names[i]}`:`🔒 ${n}. ${names[i]}`;b.classList.toggle('active',n===current);b.style.opacity=n<=unlocked?'1':'.55'});document.getElementById('progressText').textContent=`Investigation ${current} of 8`;document.getElementById('progressBar').style.width=(current/8*100)+'%';const list=JSON.parse(localStorage.getItem('rightsCollideEvidence')||'[]');document.getElementById('evidenceText').textContent=`Evidence collected: ${list.length}`}
+function complete(n){if(n>=unlocked&&unlocked<8)unlocked=n+1;localStorage.setItem('rightsCollideUnlocked',String(unlocked));go(Math.min(n+1,8))}
+function saveAll(){const ids=['r2','history1','history2','pathReason','evFor','evAgainst','evTension','evReform','sourceEval','r6','r7','matrix','r8','reform','reform2','reformEffect','reform3','finalThesis','finalEvidence','finalCounter','finalResponse','finalConclusion','final','srcName','srcLink','srcUse'];ids.forEach(id=>{const el=document.getElementById(id);if(el)responses[id]=el.value});const path=document.querySelector('input[name="path"]:checked');if(path)responses.path=path.value;localStorage.setItem('rightsCollidePrototype',JSON.stringify(responses))}
+function loadAll(){Object.keys(responses).forEach(id=>{const el=document.getElementById(id);if(el)el.value=responses[id]});if(responses.path){const r=document.querySelector(`input[name="path"][value="${responses.path}"]`);if(r)r.checked=true}}
+function addSource(){const n=document.getElementById('srcName').value.trim(),l=document.getElementById('srcLink').value.trim(),u=document.getElementById('srcUse').value.trim();if(!n){alert('Add a source name first.');return}let list=JSON.parse(localStorage.getItem('rightsCollideSources')||'[]');list.push({name:n,link:l,use:u});localStorage.setItem('rightsCollideSources',JSON.stringify(list));document.getElementById('srcName').value='';document.getElementById('srcLink').value='';document.getElementById('srcUse').value='';updateBank();alert('Source added to your evidence bank.')}
+function updateBank(){const list=JSON.parse(localStorage.getItem('rightsCollideSources')||'[]');const old=JSON.parse(localStorage.getItem('rightsCollideEvidence')||'[]');evidence=list.length+old.length;const vault=document.getElementById('evidenceText');if(vault)vault.textContent=`Evidence collected: ${evidence}`}
 init();
 </script>
 </body>
