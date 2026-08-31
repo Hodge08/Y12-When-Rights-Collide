@@ -88,22 +88,26 @@ footer{text-align:center;color:var(--muted);padding:25px}
         <h3>🧠 Your Investigation 1 Response</h3>
         <p>Complete the three questions below. Your response is collected through your school's Microsoft Forms system, so your teacher can see your name and submission.</p>
 
-        <div class="question" style="padding:10px;background:#fff;border-left:0">
-          <iframe
-            width="100%"
-            height="900"
-            src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6fS7c4gGRkmuqb0LtA7PBw5uH7YVlS5AnH5vvNpRmc5UOENRMkhDUzhRUVAxMVZMNlk5WUYwTU00MyQlQCN0PWcu&embed=true"
-            frameborder="0"
-            marginwidth="0"
-            marginheight="0"
-            style="border:none;max-width:100%;border-radius:10px"
-            allowfullscreen>
-          </iframe>
-        </div>
+        <div class="question" style="text-align:center;padding:30px 20px;background:#f7fbff;border:1px solid #d9e8f5;border-radius:14px">
+          <div style="font-size:42px;margin-bottom:8px">📝</div>
+          <h3 style="margin-top:0">Complete Investigation 1</h3>
+          <p style="max-width:650px;margin:0 auto 20px">
+            Your three responses will be collected securely through your school's Microsoft Forms system.
+            Your name and school account will be recorded with your submission.
+          </p>
+          <a class="primary" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6fS7c4gGRkmuqb0LtA7PBw5uH7YVlS5AnH5vvNpRmc5UOENRMkhDUzhRUVAxMVZMNlk5WUYwTU00MyQlQCN0PWcu" target="_blank" rel="noopener"
+             style="display:inline-block;text-decoration:none">
+            Complete Investigation 1 →
+          </a>
+          <p style="font-size:.9em;color:#667;margin:18px auto 0;max-width:600px">
+            The form will open in a new tab. Complete all three questions and click <strong>Submit</strong>.
+            Then return to this website to unlock Investigation 2.
+          </p>
+        </div></div>
 
         <div class="question">
-          <h3>🔓 Submit & unlock Investigation 2</h3>
-          <p><strong>Important:</strong> First click <strong>Submit</strong> inside the Microsoft Form above. Once you see the Form's confirmation message, click the button below to unlock the next investigation.</p>
+          <h3>🔓 Return & unlock Investigation 2</h3>
+          <p><strong>Almost there:</strong> After you have submitted the Microsoft Form and seen the confirmation message, return here and click the button below.</p>
           <button class="primary" onclick="finishInvestigation1()">I have submitted Investigation 1 — unlock Investigation 2 →</button>
           <div id="finish1" class="feedback good"></div>
         </div>
