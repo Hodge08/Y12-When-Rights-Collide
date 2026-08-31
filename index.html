@@ -11,6 +11,7 @@
   --good:#2f6f55; --bad:#8d4b4b;
 }
 *{box-sizing:border-box}
+html,body{width:100%;max-width:100%;overflow-x:hidden}
 body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
 header{background:linear-gradient(135deg,#203d39,#315c55 55%,#7d5636);color:white;padding:42px 7vw 48px}
 header .eyebrow{letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;opacity:.8}
@@ -26,8 +27,8 @@ nav button{border:1px solid var(--line);background:var(--panel);padding:10px 13p
 nav button.active{background:var(--accent2);color:white;border-color:var(--accent2)}
 section{display:none}.active-section{display:block}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;margin:16px 0;box-shadow:0 5px 18px #00000008}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.tile{padding:20px;border:1px solid var(--line);border-radius:14px;background:#fff;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:14px;min-width:0}
+.tile{padding:20px;border:1px solid var(--line);border-radius:14px;background:#fff;cursor:pointer;min-width:0;overflow-wrap:anywhere}
 .tile:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0000000c}
 .tag{display:inline-block;background:#eee7da;border-radius:99px;padding:4px 9px;font-size:.78rem;color:#6b4b2c}
 .question{margin:20px 0;padding:18px;background:#f7f4ee;border-left:4px solid var(--gold);border-radius:8px}
@@ -65,7 +66,7 @@ footer{text-align:center;color:var(--muted);padding:25px}
   <main>
     <section id="s1" class="active-section">
       <div class="card">
-        <span class="tag">CASE FILE 01 • COUNTRY, CULTURE & DEVELOPMENT</span>
+        <span class="tag">INVESTIGATION 01 • THE PROBLEM</span>
         <h2>Welcome, Stage 2 Legal Students.</h2>
         <p>Welcome to your <strong>When Rights Collide Final Assessment Task</strong>. Over the next four weeks, you will investigate Indigenous rights, examine how Australian law protects these rights, explore real-world situations where rights and competing interests collide, and use your research and evidence to develop your own informed legal judgment.</p>
 
@@ -85,30 +86,23 @@ footer{text-align:center;color:var(--muted);padding:25px}
           <p><strong>Both sides have legitimate interests. The question is how the law should respond when those interests collide.</strong></p>
         </div>
 
-        <h3>🧠 Your Investigation 1 Response</h3>
-        <p>Complete the three questions below. Your response is collected through your school's Microsoft Forms system, so your teacher can see your name and submission.</p>
-
-        <div class="question" style="text-align:center;padding:30px 20px;background:#f7fbff;border:1px solid #d9e8f5;border-radius:14px">
-          <div style="font-size:42px;margin-bottom:8px">📝</div>
-          <h3 style="margin-top:0">Complete Investigation 1</h3>
-          <p style="max-width:650px;margin:0 auto 20px">
-            Your three responses will be collected securely through your school's Microsoft Forms system.
-            Your name and school account will be recorded with your submission.
-          </p>
-          <a class="primary" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6fS7c4gGRkmuqb0LtA7PBw5uH7YVlS5AnH5vvNpRmc5UOENRMkhDUzhRUVAxMVZMNlk5WUYwTU00MyQlQCN0PWcu" target="_blank" rel="noopener"
-             style="display:inline-block;text-decoration:none">
+        <h3>📝 Investigation 1 — Record your response</h3>
+        <div class="question" style="text-align:center;padding:28px 20px;background:#f7fbff;border:1px solid #d9e8f5;border-radius:14px;">
+          <div style="font-size:40px;margin-bottom:6px;">📝</div>
+          <h3 style="margin-top:0;">Complete the 3 Investigation 1 questions</h3>
+          <p>Your responses will be collected through your school's Microsoft Forms system and recorded with your school account.</p>
+          <a class="primary" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=6fS7c4gGRkmuqb0LtA7PBw5uH7YVlS5AnH5vvNpRmc5UOENRMkhDUzhRUVAxMVZMNlk5WUYwTU00MyQlQCN0PWcu" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none;">
             Complete Investigation 1 →
           </a>
-          <p style="font-size:.9em;color:#667;margin:18px auto 0;max-width:600px">
-            The form will open in a new tab. Complete all three questions and click <strong>Submit</strong>.
-            Then return to this website to unlock Investigation 2.
+          <p class="small" style="margin:16px auto 0;max-width:650px;">
+            The form opens in a new tab. Submit the form, then return to this page to unlock Investigation 2.
           </p>
-        </div></div>
+        </div>
 
         <div class="question">
-          <h3>🔓 Return & unlock Investigation 2</h3>
-          <p><strong>Almost there:</strong> After you have submitted the Microsoft Form and seen the confirmation message, return here and click the button below.</p>
-          <button class="primary" onclick="finishInvestigation1()">I have submitted Investigation 1 — unlock Investigation 2 →</button>
+          <h3>🔓 Unlock the next investigation</h3>
+          <p>Save your initial position and questions. You will return to your original judgment at the end of the investigation to see whether the evidence changed your thinking.</p>
+          <button class="primary" onclick="finishInvestigation1()">Save & unlock Investigation 2 →</button>
           <div id="finish1" class="feedback good"></div>
         </div>
       </div>
@@ -397,14 +391,14 @@ const responses={};
 
 function finishInvestigation1(){
  const fb=document.getElementById('finish1');
- if(!confirm('Have you already clicked Submit in the Microsoft Form and seen the confirmation message?')) return;
+ if(!confirm('Have you submitted the Microsoft Form and seen the confirmation message?')) return;
  unlocked=Math.max(unlocked,2);
  localStorage.setItem('rightsCollideUnlocked',String(unlocked));
  fb.style.display='block';
  fb.className='feedback good';
- fb.textContent='Investigation 1 marked complete. Investigation 2 is now unlocked.';
+ fb.textContent='Investigation 1 complete. Investigation 2 is now unlocked.';
  update();
- setTimeout(()=>go(2),700);
+ setTimeout(()=>go(2),500);
 }
 function checkQ2(){
  const x=document.querySelector('input[name="q2"]:checked'), fb=document.getElementById('fb2');
@@ -464,7 +458,7 @@ function go(n){
  for(let i=1;i<=8;i++) document.getElementById('s'+i).classList.remove('active-section');
  document.getElementById('s'+n).classList.add('active-section');
  update();
- window.scrollTo({top:0,behavior:'smooth'});
+ window.scrollTo({top:0,left:0,behavior:'smooth'}); document.documentElement.scrollLeft=0; document.body.scrollLeft=0;
 }
 function update(){
  document.querySelectorAll('#nav button').forEach((b,i)=>{
